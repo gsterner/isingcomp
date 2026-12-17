@@ -3,3 +3,5 @@
 *** TODO Think of api for handling separate S and J that can be combined
 **** The use case is that one has a J and just want random S.
 *** TODO Remove pylab from simulation code
+
+*** TODO Steps toward a more binary computer
